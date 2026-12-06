@@ -1,0 +1,8 @@
+Website Leads, a free Claude skill by Clayframe Studio (clayframe.studio).
+
+Free to install, use and change for yourself and your own business.
+You may not sell it, or repackage and give it away as your own, without written permission from
+Clayframe Studio.
+
+Provided as is, without warranty. Business data comes from public Google Maps listings through
+Apify; you are responsible for how you contact businesses and for following the rules where you live.
